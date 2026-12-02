@@ -1,35 +1,213 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WISE 2027</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: #222;
-      text-align: center;
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WISE 2027 | The 28th International Conference on Web Information Systems Engineering</title>
+  <meta name="description" content="WISE 2027, the 28th International Conference on Web Information Systems Engineering, 1–5 November 2027, Hangzhou, China.">
+  <link rel="canonical" href="https://www.wise-conferences.org/2027/">
+  <!-- Preview when the link is shared (WeChat, e-mail, social media) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WISE 2027">
+  <meta property="og:title" content="WISE 2027 | The 28th International Conference on Web Information Systems Engineering">
+  <meta property="og:description" content="WISE 2027, the 28th International Conference on Web Information Systems Engineering, 1–5 November 2027, Hangzhou, China.">
+  <meta property="og:url" content="https://www.wise-conferences.org/2027/">
+  <meta property="og:image" content="https://www.wise-conferences.org/2027/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#3d5a75">
+  <!-- Event details for search engines -->
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "WISE 2027: The 28th International Conference on Web Information Systems Engineering",
+    "startDate": "2027-11-01",
+    "endDate": "2027-11-05",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": "Hangzhou, China",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Hangzhou",
+        "addressRegion": "Zhejiang",
+        "addressCountry": "CN"
+      }
+    },
+    "image": [
+      "https://www.wise-conferences.org/2027/images/og-image.jpg"
+    ],
+    "description": "WISE is a leading international forum for research on Web technologies, methodologies and applications.",
+    "url": "https://www.wise-conferences.org/2027/",
+    "organizer": {
+      "@type": "Organization",
+      "name": "WISE Society",
+      "url": "https://www.wise-conferences.org/"
     }
-    header {
-      background: #1f3864;
-      color: #fff;
-      padding: 80px 20px;
-    }
-    h1 { font-size: 48px; margin: 0 0 16px; }
-    h2 { font-size: 22px; font-weight: normal; margin: 0 0 12px; }
-    p { font-size: 18px; margin: 0; }
-    main { padding: 40px 20px; }
-  </style>
+  }
+  </script>
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="home.css?v=8">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 </head>
-<body>
-  <header>
-    <h1>WISE 2027</h1>
-    <h2>The 28th International Conference on Web Information Systems Engineering</h2>
-    <p>1–5 November 2027, Hangzhou, China</p>
-  </header>
-  <main>
-    <p>Website under construction. More information coming soon.</p>
-  </main>
+<body class="home">
+
+<header id="header"></header>   <!-- menu comes from menu.js -->
+
+<main>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-text">
+      <h1>The 28<sup>th</sup> International Conference on <span class="accent">Web Information Systems Engineering</span></h1>
+      <p class="meta">1&ndash;5 November 2027 &middot; Hangzhou, China</p>
+      <div class="actions">
+        <a class="btn solid" href="call-for-papers.html">Call for Papers</a>
+        <a class="btn" href="#dates">Important Dates</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== KEY FACTS ==================== -->
+<div class="container">
+  <div class="facts">
+    <div class="fact">
+      <span class="label">When</span>
+      <span class="value">1&ndash;5 November 2027</span>
+      <span class="sub">Monday to Friday</span>
+    </div>
+    <div class="fact">
+      <span class="label">Where</span>
+      <span class="value">Hangzhou, China</span>
+      <span class="sub">Venue to be announced</span>
+    </div>
+    <div class="fact">
+      <span class="label">Paper Submission</span>
+      <span class="value" data-deadline>To be announced</span>
+      <span class="sub"><a href="call-for-papers.html">See the Call for Papers</a></span>
+    </div>
+    <div class="fact">
+      <span class="label">Countdown</span>
+      <div id="countdown" class="countdown"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== WELCOME ==================== -->
+<section class="band">
+  <div class="container welcome">
+    <div>
+      <p class="eyebrow">Welcome</p>
+      <h2>Welcome to WISE 2027</h2>
+      <p>The International Conference on Web Information Systems Engineering (<strong>WISE</strong>) is a leading international forum for research on Web technologies, methodologies and applications. It brings together scholars, researchers, professionals and industry practitioners to share their latest innovations and findings.</p>
+      <p><strong>WISE 2027</strong>, the 28<sup>th</sup> edition of the conference, will be held in <strong>Hangzhou, China</strong>, from <strong>1 to 5 November 2027</strong>. More information will be published on this website soon.</p>
+      <p>More information about the WISE conference series is available on the <a href="https://www.wise-conferences.org/" target="_blank">WISE Society website</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== NEWS + DATES ==================== -->
+<section class="band tint" id="dates">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">Latest</p>
+      <h2>News</h2>
+      <ul class="timeline">
+        <li class="key"><span class="when">December 2026</span><span class="what">The WISE 2027 website is online. The <a href="call-for-papers.html">Call for Papers</a> is available.</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">Plan ahead</p>
+      <h2>Important Dates</h2>
+      <ul class="timeline" data-dates></ul>   <!-- filled from SITE.dates in menu.js -->
+      <p class="note-small" data-dates-note hidden></p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TOPICS ==================== -->
+<section class="band">
+  <div class="container">
+    <p class="eyebrow">Call for Papers</p>
+    <h2>Topics of Interest</h2>
+    <p>WISE 2027 invites original and high-quality research papers that address important research problems related to the Web as a platform connecting people, machines and systems. Contributions with the potential for positive societal impact are particularly welcome. Topics include (but are not limited to):</p>
+    <ul class="tags">
+      <li>AI and Web Analytics</li><li>Clickstream Analytics</li><li>Crowdsourcing</li><li>Data Science and AI technology</li>
+      <li>Deep/Hidden Web</li><li>E-learning</li><li>Graph data management, RDF, social networks</li><li>Human Factors and Social Issues</li>
+      <li>Knowledge extraction and management</li><li>Linked Open Data</li><li>LLM Web-based applications</li><li>Machine/Deep Learning for the Web</li>
+      <li>Rich Web UI and HCI</li><li>Semantic Web and Ontology</li><li>Social Web Models and Analysis</li><li>Web advertising and community analysis</li>
+      <li>Web computing</li><li>Web Mining</li><li>Web Agents and Web Intelligence</li><li>Web Mobile Applications</li>
+      <li>Web Big Data Techniques and Mining</li><li>Web Data Models</li><li>Web information quality and fusion</li><li>Web Information Retrieval and Text Analytics</li>
+      <li>Web Information Systems</li><li>Web Metrics and Performance</li><li>Web Warehousing</li><li>Web Security and Trust Management</li>
+      <li>Web service management</li><li>Web Tools and Visualization</li><li>Web-based Applications</li><li>Web-based Business Processes and Web Services</li>
+      <li>Web-scale Distributed and Cloud Computing</li><li>XML and semi-structured data</li>
+    </ul>
+    <a class="btn dark" href="call-for-papers.html">Read the full Call for Papers</a>
+  </div>
+</section>
+
+<!-- ==================== PREVIOUS EDITIONS ==================== -->
+<section class="band tint">
+  <div class="container">
+    <p class="eyebrow">Since 2000</p>
+    <h2>Previous WISE Conferences</h2>
+    <ul class="editions-row" id="editions">
+      <li><a href="https://conferences.sigappfr.org/wise2026/" target="_blank"><b>2026</b><span>Italy</span></a></li>
+      <li><a href="https://wise2025.ficloud.org/" target="_blank"><b>2025</b><span>Morocco</span></a></li>
+      <li><a href="https://wise2024-qatar.com/" target="_blank"><b>2024</b><span>Qatar</span></a></li>
+      <li><a href="http://www.wise-conferences.org/2023/" target="_blank"><b>2023</b><span>Australia</span></a></li>
+      <li><a href="https://wise2022.sigappfr.org/" target="_blank"><b>2022</b><span>France</span></a></li>
+      <li><a href="http://www.wise-conferences.org/2021" target="_blank"><b>2021</b><span>Australia</span></a></li>
+      <li><a href="http://wasp.cs.vu.nl/WISE2020/" target="_blank"><b>2020</b><span>Netherlands</span></a></li>
+      <li><a href="https://wise2019.comp.polyu.edu.hk/" target="_blank"><b>2019</b><span>China</span></a></li>
+      <li class="more"><a href="http://wise2018.connect.rs/index.html" target="_blank"><b>2018</b><span>UAE</span></a></li>
+      <li class="more"><a href="http://www.wise-conferences.org/2017/index.html" target="_blank"><b>2017</b><span>Russia</span></a></li>
+      <li class="more"><a href="http://www.wise-conferences.org/2016/index.html" target="_blank"><b>2016</b><span>China</span></a></li>
+      <li class="more"><a href="http://www4.cis.fiu.edu/wise2015/" target="_blank"><b>2015</b><span>USA</span></a></li>
+      <li class="more"><a href="http://delab.csd.auth.gr/wise2014/" target="_blank"><b>2014</b><span>Greece</span></a></li>
+      <li class="more"><a href="http://wise2013.njue.edu.cn/" target="_blank"><b>2013</b><span>China</span></a></li>
+      <li class="more"><a href="http://www.wise2012.cs.ucy.ac.cy/" target="_blank"><b>2012</b><span>Cyprus</span></a></li>
+      <li class="more"><a href="http://www.wise2011.org/" target="_blank"><b>2011</b><span>Australia</span></a></li>
+      <li class="more"><a href="http://conference.cs.cityu.edu.hk/wise2010/" target="_blank"><b>2010</b><span>China</span></a></li>
+      <li class="more"><a href="http://www.informatik.uni-trier.de/~ley/db/conf/wise/wise2009.html" target="_blank"><b>2009</b><span>Poland</span></a></li>
+      <li class="more"><a href="http://www.informatik.uni-trier.de/~ley/db/conf/wise/wise2008.html" target="_blank"><b>2008</b><span>New Zealand</span></a></li>
+      <li class="more"><a href="http://wise2007.loria.fr/pmwiki/pmwiki.php" target="_blank"><b>2007</b><span>France</span></a></li>
+      <li class="more"><a href="http://www.informatik.uni-trier.de/~ley/db/conf/wise/wise2006.html" target="_blank"><b>2006</b><span>China</span></a></li>
+      <li class="more"><a href="http://www.cse.unsw.edu.au/~jas/wise05/index.htm" target="_blank"><b>2005</b><span>USA</span></a></li>
+      <li class="more"><a href="http://itee.uq.edu.au/~wise04/" target="_blank"><b>2004</b><span>Australia</span></a></li>
+      <li class="more"><a href="http://www.informatik.uni-trier.de/~ley/db/conf/wise/wise2003.html" target="_blank"><b>2003</b><span>Italy</span></a></li>
+      <li class="more"><a href="http://mandolin.cais.ntu.edu.sg/wise2002/" target="_blank"><b>2002</b><span>Singapore</span></a></li>
+      <li class="more"><a href="http://www.informatik.uni-trier.de/~ley/db/conf/wise/wise2001-1.html" target="_blank"><b>2001</b><span>Japan</span></a></li>
+      <li class="more"><a href="http://www.cs.cityu.edu.hk/~wise2000/" target="_blank"><b>2000</b><span>China</span></a></li>
+    </ul>
+    <button class="btn dark toggle" id="toggle-editions" type="button">Show all 27 editions</button>
+  </div>
+</section>
+
+</main>
+
+<footer id="footer"></footer>
+<script src="menu.js?v=8"></script>
+<script>
+  // Header: transparent over the photo, white after scrolling.
+  (function () {
+    var header = document.getElementById("header");
+    var onScroll = function () { header.classList.toggle("solid", window.scrollY > 60); };
+    onScroll();
+    window.addEventListener("scroll", onScroll);
+
+    // Previous editions: show the latest 8, toggle the rest.
+    var list = document.getElementById("editions"), btn = document.getElementById("toggle-editions");
+    btn.onclick = function () {
+      var open = list.classList.toggle("open");
+      btn.textContent = open ? "Show fewer" : "Show all 27 editions";
+    };
+  })();
+</script>
 </body>
 </html>
